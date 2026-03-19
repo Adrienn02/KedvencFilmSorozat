@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>Filmek és Sorozatok Világa</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    background: rgba(0,0,0,0.4);
+}
+
+header h1{
+    font-size:40px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+}
+
+.section{
+    background: rgba(255,255,255,0.1);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.section h2{
+    color:#ffd700;
+}
+
+.filmek{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin-top:15px;
+}
+
+.film{
+    background:rgba(0,0,0,0.4);
+    padding:15px;
+    text-align:center;
+    border-radius:8px;
+}
+
+.film:hover{
+    transform:scale(1.05);
+    background:rgba(0,0,0,0.6);
+}
+
+input{
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    width:70%;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    background:#ffd700;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ffcc00;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background: rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🎬 Filmek és Sorozatok Világa</h1>
+<p>Miért jó filmeket és sorozatokat nézni?</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>Miért jó filmeket nézni?</h2>
+<p>
+A filmek és sorozatok segítenek kikapcsolódni, szórakozni és új történeteket megismerni. 
+Megismerhetünk más kultúrákat, érdekes karaktereket és izgalmas világokat.
+</p>
+
+<ul>
+<li>🎥 Szórakoztat</li>
+<li>🌍 Új világokat mutat meg</li>
+<li>😊 Segít kikapcsolódni</li>
+<li>🤝 Beszédtéma lehet barátokkal</li>
+</ul>
+</div>
+
+
+
+</div>
+
+<div class="section">
+<h2>Mi a te kedvenc filmed?</h2>
+
+<input type="text" id="kedvencFilm" placeholder="Írd be a kedvenc filmed...">
+<button onclick="mutat()">Küldés</button>
+
+<p id="valasz"></p>
+
+</div>
+
+</div>
+
+<footer>
+<p>Filmes oldal | HTML példa</p>
+</footer>
+
+<script>
+function mutat(){
+    let film = document.getElementById("kedvencFilm").value;
+    document.getElementById("valasz").innerHTML = 
+    "A kedvenc filmed: <b>" + film + "</b> 🎬";
+}
+</script>
+
+</body>
+</html>
